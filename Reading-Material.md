@@ -11,3 +11,7 @@ The National Acoustic Laboratories in Australia maintains a detailed and standar
 Main Link: [The Official NOISE Database website](https://noisedb.nal.gov.au/)
 
 Research Paper: [Paper by Elizabeth Francis Beth, Megan Gilliver, Warwick Williams](https://doi.org/10.1080/11745398.2013.793157) (_Requires purchase for access to the full paper_)
+
+## Article: [6 Ways to Listen to Music Without Damaging Your Ears](https://www.everythingzoomer.com/featured/sponsored-content/2019/05/29/6-ways-listen-music-without-damaging-ears/)
+
+## Article: [How Loud Can You Play Music Without Damaging Your Hearing?](https://www.livescience.com/32783-how-loud-can-you-play-music-without-damaging-your-hearing.html)
